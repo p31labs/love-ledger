@@ -1,3 +1,5 @@
+> **This repo has been consolidated into [p31labs/andromeda](https://github.com/p31labs/andromeda). This repo is read-only.**
+
 # @p31/love-ledger
 
 **L.O.V.E. — Ledger of Ontological Volume and Entropy**
